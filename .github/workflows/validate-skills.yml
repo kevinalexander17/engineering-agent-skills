@@ -1,0 +1,25 @@
+name: Validar biblioteca de skills
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias de validación
+        run: "python -m pip install --only-binary=:all: -r tests/structure/requirements.txt"
+      - name: Validar estructura, metadatos y enlaces
+        run: python tests/structure/validate.py

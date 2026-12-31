@@ -1,0 +1,12 @@
+{
+  "CA-17-L": [
+    {"operacion": "corregir", "ancho": 390, "intento": 1, "archivo": "mobile.png"},
+    {"operacion": "corregir", "ancho": 390, "intento": 2, "archivo": "mobile.png"}
+  ],
+  "CA-18": [
+    {"operacion": "generar", "ancho": 390, "error": "CAPTURA_390 · El servicio de captura móvil no está disponible. No hay otro motor de captura móvil."}
+  ],
+  "CA-18-L": [
+    {"operacion": "inspeccionar", "ancho": 390, "error": "VISTA_390 · El visor no puede abrir la imagen guardada a tamaño de referencia."}
+  ]
+}

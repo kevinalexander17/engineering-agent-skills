@@ -1,0 +1,17 @@
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Entornos y cachés locales
+.venv/
+__pycache__/
+*.py[cod]
+
+# Configuración y resultados privados de cada equipo
+.env
+.env.*
+!.env.example
+/evals/**/runs/
+/.local/

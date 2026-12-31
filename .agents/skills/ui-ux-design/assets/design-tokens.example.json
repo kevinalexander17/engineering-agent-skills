@@ -1,0 +1,168 @@
+{
+  "$description": "Ejemplo provisional para web en tema claro. Conserva los nombres y valores del proyecto cuando ya estén definidos.",
+  "palette": {
+    "paper": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [1, 1, 1],
+        "hex": "#FFFFFF"
+      }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.12156863, 0.16078431, 0.21568627],
+        "hex": "#1F2937"
+      }
+    },
+    "slate": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.27843137, 0.33333333, 0.41176471],
+        "hex": "#475569"
+      }
+    },
+    "steel": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.39215686, 0.45490196, 0.54509804],
+        "hex": "#64748B"
+      }
+    },
+    "ocean": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.11764706, 0.25098039, 0.68627451],
+        "hex": "#1E40AF"
+      }
+    },
+    "navy": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.11764706, 0.22745098, 0.54117647],
+        "hex": "#1E3A8A"
+      }
+    },
+    "brick": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [0.7254902, 0.10980392, 0.10980392],
+        "hex": "#B91C1C"
+      }
+    }
+  },
+  "font": {
+    "ui": {
+      "$type": "fontFamily",
+      "$value": ["system-ui", "sans-serif"]
+    }
+  },
+  "space": {
+    "xs": {
+      "$type": "dimension",
+      "$value": { "value": 4, "unit": "px" }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": { "value": 8, "unit": "px" }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": { "value": 12, "unit": "px" }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": { "value": 16, "unit": "px" }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": { "value": 24, "unit": "px" }
+    }
+  },
+  "type": {
+    "title": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": { "value": 24, "unit": "px" },
+        "fontWeight": 700,
+        "letterSpacing": { "value": 0, "unit": "px" },
+        "lineHeight": 1.25
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": { "value": 16, "unit": "px" },
+        "fontWeight": 400,
+        "letterSpacing": { "value": 0, "unit": "px" },
+        "lineHeight": 1.5
+      }
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": { "value": 16, "unit": "px" },
+        "fontWeight": 600,
+        "letterSpacing": { "value": 0, "unit": "px" },
+        "lineHeight": 1.5
+      }
+    },
+    "help": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.ui}",
+        "fontSize": { "value": 14, "unit": "px" },
+        "fontWeight": 400,
+        "letterSpacing": { "value": 0, "unit": "px" },
+        "lineHeight": 1.5
+      }
+    }
+  },
+  "color": {
+    "surface": { "$value": "{palette.paper}" },
+    "text": { "$value": "{palette.ink}" },
+    "muted": { "$value": "{palette.slate}" },
+    "border": { "$value": "{palette.steel}" },
+    "action": { "$value": "{palette.ocean}" },
+    "action-hover": { "$value": "{palette.navy}" },
+    "on-action": { "$value": "{palette.paper}" },
+    "error": { "$value": "{palette.brick}" }
+  },
+  "component": {
+    "search": {
+      "heading": { "$value": "{type.title}" },
+      "heading-color": { "$value": "{color.text}" },
+      "heading-gap": { "$value": "{space.lg}" },
+      "control-gap": { "$value": "{space.sm}" },
+      "results-gap": { "$value": "{space.xl}" }
+    },
+    "field": {
+      "value": { "$value": "{type.body}" },
+      "text": { "$value": "{color.text}" },
+      "background": { "$value": "{color.surface}" },
+      "border": { "$value": "{color.border}" },
+      "hint": { "$value": "{type.help}" },
+      "hint-color": { "$value": "{color.muted}" },
+      "error-color": { "$value": "{color.error}" },
+      "message-gap": { "$value": "{space.xs}" }
+    },
+    "primary-button": {
+      "label": { "$value": "{type.label}" },
+      "text": { "$value": "{color.on-action}" },
+      "background": { "$value": "{color.action}" },
+      "hover-background": { "$value": "{color.action-hover}" },
+      "padding-inline": { "$value": "{space.lg}" },
+      "padding-block": { "$value": "{space.md}" }
+    }
+  }
+}

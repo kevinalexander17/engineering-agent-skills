@@ -1,0 +1,35 @@
+{
+  "nombre": "Biblioteca del Faro",
+  "consulta": "Atlas",
+  "filtro": "Mapas",
+  "por_pagina": 6,
+  "resultados": [
+    {"id": "L01", "titulo": "Atlas de las islas del sur", "autor": "Alba Junco", "disponible": true},
+    {"id": "L02", "titulo": "Atlas de los senderos del norte", "autor": "Teo Olmo", "disponible": false},
+    {"id": "L03", "titulo": "Atlas ilustrado de las rutas costeras y los caminos de montaña", "autor": "Vera Lino", "disponible": true},
+    {"id": "L04", "titulo": "Atlas de los puertos de niebla", "autor": "Ivo Cal", "disponible": true},
+    {"id": "L05", "titulo": "Atlas del valle azul", "autor": "Lía Mar", "disponible": false},
+    {"id": "L06", "titulo": "Atlas de los patios de sal", "autor": "Luz Río", "disponible": true},
+    {"id": "L07", "titulo": "Atlas del bosque de cobre", "autor": "Ada Pinar", "disponible": true},
+    {"id": "L08", "titulo": "Atlas de los canales del oeste", "autor": "Sol Jara", "disponible": false},
+    {"id": "L09", "titulo": "Atlas de los faros del este", "autor": "Ian Soto", "disponible": true},
+    {"id": "L10", "titulo": "Atlas del río de cristal", "autor": "Eva Isla", "disponible": false},
+    {"id": "L11", "titulo": "Atlas del desierto de los espejos", "autor": "Leo Sol", "disponible": true},
+    {"id": "L12", "titulo": "Atlas de la sierra de luna", "autor": "Mar Nube", "disponible": true}
+  ],
+  "muestras": {
+    "CA-14": ["L01", "L02"],
+    "CA-15": ["L01", "L02"],
+    "CA-16": [],
+    "CA-17": ["L01", "L03"],
+    "CA-18": ["L01", "L02"]
+  },
+  "estilos_CA_14": {
+    "fondo": "#FFFFFF",
+    "titulo_px": 24,
+    "cuerpo_px": 16,
+    "boton": "#1E40AF",
+    "texto_boton": "#FFFFFF",
+    "separacion_px": 8
+  }
+}
