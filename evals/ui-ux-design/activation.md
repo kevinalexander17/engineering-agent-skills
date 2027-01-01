@@ -1,6 +1,6 @@
 # Selección y alcance de `ui-ux-design`
 
-32 casos sintéticos para 18 criterios · [Resultados de selección de T-14](selection.md) · Evaluaciones documentales, visuales y de recuperación pendientes
+32 casos sintéticos para 18 criterios · [Selección](selection.md) · [Diseño documental](documentary.md) · [Mockups](visual.md) · [Recuperación](recovery.md) · [Cierre](closure.md)
 
 Seguir el [protocolo de ejecución y métricas](protocol.md). Usar una sesión nueva por petición. Enviar únicamente el texto de la petición con sus adjuntos previstos, sin mencionar el skill. Registrar el paquete seleccionado y la respuesta observada por separado según la [estrategia de evaluación](../../docs/evaluation-strategy.md). Si no se puede observar la selección, dejarla sin verificar.
 

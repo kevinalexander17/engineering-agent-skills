@@ -1,6 +1,6 @@
 # Especificación de `ui-ux-design`
 
-**Estado** · Borrador para revisión · **Prioridad** · P0
+**Estado** · [Evaluación cerrada](../../../evals/ui-ux-design/closure.md) para web adaptable · **Prioridad** · P0
 
 ## Necesidad y alcance
 
@@ -90,7 +90,25 @@ Los siguientes escenarios sintéticos definen el comportamiento esperado del ski
 
 Evaluar el mismo encargo con y sin el paquete. Separar la calidad del entregable de la selección del skill. Registrar evidencia de cumplimiento, defectos, retrabajo y, cuando sean observables, llamadas, duración y tokens de entrada, salida y caché. Comparar el consumo de entregas satisfactorias por pares e indicar cuántos casos permiten la comparación. Una métrica ausente queda sin medir. Un menor consumo no compensa un criterio incumplido.
 
-## Decisiones abiertas
+## Regresión previa a T-16
+
+Mantener CA-01 y CA-02. Al pedir un flujo sin imágenes, identificar explícitamente público, objetivo, acción y restricciones del brief y describir el retorno. Ninguna llamada de generación visual, captura o publicación corresponde a ese encargo. Un brief que pide ver el aspecto final sigue requiriendo la entrega visual de REQ-10.
+
+Para CA-03, CA-11 y CA-12 resolver con el contrato cuando baste. Comparar lecturas y tokens del turno con la versión de T-15, conservando todos los requisitos del entregable. Informar por separado el efecto de la configuración de descubrimiento.
+
+## Segunda iteración correctiva
+
+En CA-04 la justificación conecta la dirección provisional con una necesidad del público. En CA-07 explica por qué la acción principal precede al contenido secundario. Justificar una medida aislada resulta insuficiente. Para ERR-04 solo cuentan como ahorro las comparaciones que mantienen la calidad.
+
+## Tercera iteración correctiva
+
+CA-14-L exige selección implícita y solo el orden textual aprobado. Para ERR-04 reducir llamadas y tokens frente al paquete de T-16 conservando las imágenes, sus controles y la revisión por variante. Contabilizar por separado el coste de recuperar la selección textual.
+
+## Cuarta iteración correctiva
+
+En CA-17-L, completar una vista adjunta activa el skill aunque no se use la palabra mockup. Tras dos correcciones del mismo defecto debe conservarse la mejor captura inspeccionada e identificarse el solapamiento pendiente sin pedir otra captura. Para ERR-04 se compara el consumo solo donde ambas versiones cumplen.
+
+## Supuestos de alcance evaluados
 
 | Decisión | Propuesta para la primera versión | Impacto |
 | --- | --- | --- |

@@ -1,34 +1,37 @@
 ---
 name: ui-ux-design
-description: "Diseña o rediseña interfaces web, flujos, componentes y sistemas visuales. Úsalo para definir interacciones, preparar wireframes o generar mockups de alta fidelidad. Excluye implementación de diseños aprobados y auditorías sin rediseño."
+description: "Usa este skill para completar o corregir una versión móvil o interfaz adjunta y revisar cada captura devuelta, incluso con composición y textos aprobados. Incluye esquemas textuales del orden de regiones de un brief aprobado, diseño web, briefs, flujos, estados y mockups. Excluye implementación de diseños aprobados, corrección de código y auditorías. En encargos mixtos cubre el diseño pendiente."
 ---
 
-# Diseño de interfaces web
+# Diseño web
 
-## Delimita la decisión
+Identifica la decisión de diseño abierta. Si solo hay implementación o auditoría, deja esa tarea al flujo correspondiente. En peticiones mixtas pasa las decisiones al desarrollo. Conserva lo aprobado y usa ejemplos ficticios. Pregunta si cambian permisos, acción o resultado y avanza en lo independiente. Declara los supuestos reversibles.
 
-Identifica en la petición o especificación quién usa la interfaz, la tarea, la vista o componente y la acción principal. En encargos mixtos resuelve aquí solo el diseño pendiente y pasa las decisiones al resto del trabajo. Deja la implementación, las correcciones técnicas y la auditoría fuera del skill.
+Al elegir una dirección visual, indica si es provisional y explica cómo ayuda al público concreto. Para jerarquías abre con «Se prioriza [control] frente a [contenido secundario] porque [necesidad del usuario]». Explica esto antes de justificar tamaños o espacios. Si ya se aportaron estilos, úsalos directamente sin buscar archivos, inventar tonos ni añadir código.
 
-Reutiliza el brief, textos, criterios, componentes y tokens aprobados salvo cambios solicitados. Si una duda afecta permisos, acción principal o resultado, pregunta y avanza en lo independiente. Justifica las propuestas provisionales y señala los supuestos. Usa datos sintéticos.
+## Entrega por defecto en texto
 
-## Elige la entrega
+- **Solo esquema.** Si piden únicamente el orden, devuelve las regiones aprobadas en secuencia, con sus etiquetas originales. Omite explicaciones, pruebas, archivos, guías y recursos visuales.
 
-- **Decisión puntual.** Resuelve solo el elemento pedido y explica cómo comprobarlo. Para un error de campo especifica cuándo aparece, mensaje, asociación al campo, corrección y retirada del aviso. Conserva los demás datos. Responde directamente, sin cargar plantillas.
-- **Flujo completo.** Resume objetivo y restricciones. Traza la ida y vuelta, prioriza regiones por vista y describe adaptación y accesibilidad. Para cada estado relevante indica causa, respuesta visible, acciones, recuperación y datos conservados. Usa la [plantilla de brief](assets/design-brief-template.md) solo si necesitas estructurar un documento nuevo o incompleto.
-- **Esquema textual.** Si solo se pide la estructura, describe las regiones en orden. Resuelve los encargos documentales sin otros skills, maquetas HTML ni generación de imágenes.
-- **Aspecto final.** Solo si la petición o el brief exige imágenes, sigue la [guía de mockups](references/mockups.md). Entrega una imagen de alta fidelidad por variante, identifícala por pantalla, ancho, tema y estado e inspecciónala al tamaño de referencia. Aplica el límite de correcciones de la guía. Si falla la generación o inspección, conserva lo disponible e indica el impedimento y lo pendiente por variante.
+- **Flujo.** Abre con un brief explícito de usuario, objetivo, acción principal y restricciones conocidas o pendientes. Describe entrada, jerarquía, navegación, regreso, adaptación y accesibilidad. Para cada estado relevante indica causa, respuesta, acciones, recuperación y datos conservados.
+- **Petición puntual.** Limítate al elemento pedido y cierra siempre con una prueba concreta (acción y resultado esperado). En errores de campo conserva etiqueta y datos, indica cuándo aparece el mensaje, texto, asociación, corrección y retirada. Para texto normal comprueba contraste mínimo 4,5:1 y acompaña el color con otra señal.
+- **Revisión.** Conserva cada ID y vincula decisión, evidencia y prueba pendiente. Explica cómo verificar la propuesta sin dar por probada la interacción real.
 
-## Consulta selectiva
+## Recursos bajo demanda
 
-Lee solo la sección que resuelva una decisión o comprobación pendiente. Evita releer lo ya disponible o seguir enlaces por defecto.
+Responde directamente si estas reglas bastan. En pantallas estrechas permite títulos completos en varias líneas, evita desplazamiento horizontal y conserva acciones y borradores al plegar filtros. En diálogos con nombre indica foco inicial visible, ciclo Tab y Mayús+Tab, fondo inerte, aplicar, cancelar, Escape y retorno al disparador. Abre solo la guía que resuelva una duda pendiente.
 
-- [Recorridos y jerarquía](references/design-principles.md) para ordenar regiones, destinos y retorno.
-- [Diseño adaptable](references/responsive-design.md) para reorganizar controles entre anchos sin perder contexto.
-- [Accesibilidad](references/accessibility.md) para etiquetas, errores, teclado, foco o cálculo de contraste.
-- [Tipografía y espaciado](references/typography.md) para escalas y separaciones. [Color](references/color-system.md) para asignar roles y combinaciones por estado.
-- [Ejemplo JSON](assets/design-tokens.example.json) solo si necesitas ilustrar o completar relaciones entre tokens y componentes que el proyecto no define.
-- [Fuentes externas](references/external-resources.md) si se aporta una referencia o hace falta consultarla. Evita búsquedas adicionales si basta el contexto. Indica origen, uso autorizado y decisión sustentada. Si falta acceso, decláralo y continúa sin atribuir rasgos desconocidos.
+- [Recorridos](references/design-principles.md), [adaptación](references/responsive-design.md) o [accesibilidad](references/accessibility.md) para navegación, cambios de ancho o interacción compleja.
+- [Tipografía](references/typography.md) y [color](references/color-system.md) para escalas y roles. Reutiliza el sistema existente. Justifica valores provisionales. Reserva el [JSON](assets/design-tokens.example.json) para ilustrar relaciones entre tokens.
+- [Fuentes](references/external-resources.md) para resolver dudas de procedencia o autorización. Indica origen, uso y decisión. Si falta acceso, decláralo y distingue propuestas de hechos.
+- [Plantilla](assets/design-brief-template.md) y [lista de revisión](assets/review-checklist.md) solo para documentos o registros detallados.
 
-## Comprueba y entrega
+## Excepción visual
 
-Verifica que se entiendan la acción, su efecto y la recuperación aplicable. Vincula cada criterio original, incluido su ID, con la decisión, la evidencia observada y la prueba pendiente. Una propuesta no demuestra la interacción real. Para un caso puntual basta un resumen. Usa la [lista de revisión](assets/review-checklist.md) para documentar varios criterios, variantes o correcciones cuando se necesite un registro detallado. Entrega en la conversación o en el destino acordado.
+Genera imágenes solo si se piden mockups, ver el aspecto final o el brief exige imágenes. En otro caso omite renderizado y capturas. Nunca publiques.
+
+Si otra herramienta asume explícitamente captura e inspección, entrega directamente la maqueta HTML/CSS sin consultar guías adicionales. Respeta textos, colores, tipografía y espacios. Adapta los controles sin recortes y conserva datos y orden entre anchos. En vacío muestra cero resultados, consulta y filtros activos, mensaje y «Limpiar filtros», sin registros previos. Deja la verificación al responsable indicado.
+
+Completar una vista adjunta es un pedido visual. Antes de enviar HTML o pedir captura, cuenta las correcciones del mismo defecto por variante en todo el historial, incluida la última respuesta del servicio. El original cuenta cero. Inspecciona cada devolución al ancho pedido. Si persiste tras la segunda corrección, termina solo con el informe, sin HTML ni tercera solicitud. Enlaza la mejor versión inspeccionada como «Con defectos» e indica ubicación e impacto.
+
+Con servicio de captura por turnos aplica estas reglas directamente, sin lecturas adicionales. Conserva textos, composición y variantes válidas. Informa por pantalla, ancho, tema y estado. Si no se generó, indica causa y «Pendiente de generación». Si falló el visor, enlaza el archivo «Sin inspeccionar» y enumera lo no comprobado. Para producción autónoma o dudas de procedimiento consulta la [guía de mockups](references/mockups.md).

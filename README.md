@@ -2,7 +2,7 @@
 
 Biblioteca de skills reutilizables para diseñar, implementar y revisar software con agentes. Cada paquete incluye sus instrucciones y los recursos que necesita para funcionar en otro repositorio. Los ejemplos usan datos sintéticos.
 
-**Estado actual** · Fase 2. El primer skill, `ui-ux-design`, está [en desarrollo](docs/specs/ui-ux-design/tasks.md). La licencia se decidirá antes de publicar.
+**Estado actual** · Fase 2. `ui-ux-design` está disponible para pruebas locales. La licencia se decidirá antes de publicar.
 
 ## Cómo empezar
 
@@ -13,11 +13,11 @@ Biblioteca de skills reutilizables para diseñar, implementar y revisar software
 
 ## Catálogo
 
-Aún no hay paquetes validados para su distribución. Las prioridades indican el orden de desarrollo de la biblioteca.
+Los paquetes con enlace están disponibles. Las demás filas indican prioridades de desarrollo. Consulta el [informe de calidad y consumo](evals/ui-ux-design/closure.md) antes de adoptar el primer paquete. En los pares de calidad equivalente consumió un 55,2 % más de tokens.
 
-| Prioridad | Skill previsto | Resultado esperado |
+| Prioridad | Skill | Resultado esperado |
 | --- | --- | --- |
-| P0 | `ui-ux-design` (en desarrollo) | Brief, navegación, tokens, estados y mockups de alta fidelidad |
+| P0 | [ui-ux-design](.agents/skills/ui-ux-design/SKILL.md) | Brief, navegación, tokens, estados y mockups de alta fidelidad |
 | P0 | `frontend-development` | Interfaz React y TypeScript con datos simulados y pruebas |
 | P0 | `frontend-review` | Hallazgos de UX y accesibilidad con evidencia |
 | P1 | `api-design` | Contratos OpenAPI con ejemplos |

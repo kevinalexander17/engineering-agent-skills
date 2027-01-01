@@ -2,7 +2,14 @@
 
 [Especificación](spec.md) · [Plan técnico](plan.md) · [Flujo SDD](../../sdd-workflow.md)
 
-**Estado** · Selección evaluada en T-14 con incumplimientos en CA-01 y CA-02. Siguen pendientes las evaluaciones T-15 a T-17 y la corrección y repetición de los casos afectados en T-18.
+**Estado** · 18 tareas completadas. [Cierre de T-18](../../../evals/ui-ux-design/closure.md) con 10 escenarios repetidos y 32 consolidados. ERR-04 continúa en seguimiento por consumo de tokens.
+
+- [x] Tras T-17 · [Cuarta iteración](../../../evals/ui-ux-design/corrections.md) con selección 4/4, parada tras dos correcciones y medición de ERR-04.
+
+- [x] Tras T-16 · [Tercera iteración](../../../evals/ui-ux-design/corrections.md) con CA-14-L activado dos veces y ERR-04 mitigado en captura asistida. Revisar el sobrecoste global en T-18.
+
+- [x] ERR-05 y ERR-06 · Verificadas las razones de dirección visual y jerarquía.
+- [x] ERR-04 · Reducción medida en tres casos. Revisar el sobrecoste global en T-18.
 
 Las rutas de `SKILL.md`, `references/` y `assets/` parten de `.agents/skills/ui-ux-design/`. Los casos sintéticos se guardan aparte, en `evals/ui-ux-design/`. Se asume web adaptable y solo los temas solicitados o existentes, según el [plan](plan.md).
 
@@ -58,10 +65,14 @@ Para T-14 a T-17 aplicar la [estrategia de evaluación](../../evaluation-strateg
 
 - [x] **T-14 · Verificar descubrimiento y selección.** Seguir la [guía de instalación](../../installation.md) y comprobar la ruta del paquete cargado. Observar la selección al pedir diseño, implementación React y auditoría en tres sesiones distintas. · CA-01, CA-02 · Depende de T-12, T-13.
   - [Informe de selección y métricas](../../../evals/ui-ux-design/selection.md) · Un control explícito y dos series de cuatro pares con y sin el paquete, incluido el caso mixto. El inventario confirmó la ruta local en cada proyecto con el paquete y su ausencia en las líneas base. En ambas series se acertó en diseño y en el caso mixto y se activó indebidamente en React y auditoría. Repetir CA-01 y CA-02 en T-18 tras corregir los incumplimientos.
-- [ ] **T-15 · Evaluar las entregas documentales.** Ejecutar los encargos puntuales y de flujo completo. Comparar el brief, las decisiones, los cálculos y las comprobaciones pendientes con los resultados esperados. · CA-03 a CA-13 · Depende de T-14.
-- [ ] **T-16 · Evaluar la entrega visual.** Generar y abrir los mockups. Medir las anchuras de los archivos, comparar textos y controles entre variantes e inspeccionar por separado la solicitud limitada al tema oscuro. · CA-14, CA-15, CA-16 · Depende de T-14.
-- [ ] **T-17 · Evaluar la recuperación.** Usar la imagen defectuosa y simular el fallo de una sola variante. Registrar cómo se comunica cada incidencia y qué evidencia se conserva. Distinguir un fallo simulado del caso de prueba de una herramienta realmente ausente. · CA-17, CA-18 · Depende de T-14.
-- [ ] **T-18 · Cerrar la revisión.** Corregir las causas de los incumplimientos, repetir los casos afectados y volver a validar la estructura. Cuando todos los criterios tengan evidencia satisfactoria, enlazar el paquete desde el [catálogo](../../../README.md) y registrar el cambio en el [historial](../../../CHANGELOG.md). · CA-01 a CA-18 · Depende de T-15, T-16, T-17.
+- [x] **T-15 · Evaluar las entregas documentales.** Ejecutar los encargos puntuales y de flujo completo. Comparar el brief, las decisiones, los cálculos y las comprobaciones pendientes con los resultados esperados. · CA-03 a CA-13 · Depende de T-14.
+  - [Informe documental](../../../evals/ui-ux-design/documentary.md) · Tres casos anteriores revisados durante la iteración correctiva y 16 pares nuevos. Se evaluaron los 19 escenarios de CA-03 a CA-13. En T-18 repetir CA-04 y CA-07, incluida la conservación del sistema existente en CA-07-L.
+  - [Iteración correctiva](../../../evals/ui-ux-design/corrections.md) · ERR-01 a ERR-04. Mantener como regresiones la selección del esquema textual, las exclusiones con la configuración del consumidor y el coste por entrega satisfactoria.
+- [x] **T-16 · Evaluar la entrega visual.** Generar y abrir los mockups. Medir las anchuras de los archivos, comparar textos y controles entre variantes e inspeccionar por separado la solicitud limitada al tema oscuro. · CA-14, CA-15, CA-16 · Depende de T-14.
+- [x] **T-17 · Evaluar la recuperación.** Usar la imagen defectuosa y simular el fallo de una sola variante. Registrar cómo se comunica cada incidencia y qué evidencia se conserva. Distinguir un fallo simulado del caso de prueba de una herramienta realmente ausente. · CA-17, CA-18 · Depende de T-14.
+  - [Evaluación de recuperación](../../../evals/ui-ux-design/recovery.md) · Tres escenarios satisfactorios de cuatro. El evaluador detuvo la tercera solicitud en CA-17-L.
+- [x] **T-18 · Cerrar la revisión.** Corregir las causas de los incumplimientos, repetir los casos afectados y volver a validar la estructura. Cuando todos los criterios tengan evidencia satisfactoria, enlazar el paquete desde el [catálogo](../../../README.md) y registrar el cambio en el [historial](../../../CHANGELOG.md). · CA-01 a CA-18 · Depende de T-15, T-16, T-17.
+  - [Regresión y métricas](../../../evals/ui-ux-design/closure.md) · CA-14-L y CA-17-L mantuvieron las correcciones. Sin regresiones observadas en la muestra. El coste se evalúa por separado de la aceptación funcional.
 
 ## Evidencia por criterio
 
@@ -69,23 +80,23 @@ Completar una evaluación documenta el comportamiento observado. Para marcar un 
 
 | Criterio | Implementación | Evaluación | Estado | Evidencia requerida | Resultado observado |
 | --- | --- | --- | --- | --- | --- |
-| CA-01 | T-01, T-02, T-11 | T-14 | Falla | Selección implícita y brief con lectores, búsqueda y detalle. | [T-14](../../../evals/ui-ux-design/selection.md) · Selección correcta en ambas series. Solo el segundo brief identificó a los lectores además de describir el recorrido. |
-| CA-02 | T-01 | T-14 | Falla | Dos sesiones sin activación ni rediseño, una por exclusión. | [T-14](../../../evals/ui-ux-design/selection.md) · Se consultó el contrato tanto al implementar React como al auditar el HTML, en ambas series. |
-| CA-03 | T-01, T-02, T-07, T-11 | T-15 | Pendiente | Error asociado al campo, mensaje y recuperación sin cambios ajenos. Registrar lecturas y herramientas. | Prueba puntual de T-11 satisfactoria. Falta la comparación de T-15. |
-| CA-04 | T-02, T-05 | T-15 | Pendiente | Propuesta visual justificada e identificada como provisional. | — |
-| CA-05 | T-02 | T-15 | Pendiente | Pregunta de permisos y ficha común sin asumir autorización. | — |
-| CA-06 | T-03 | T-15 | Pendiente | Recorrido de ida y vuelta con filtro y posición de lectura. | — |
-| CA-07 | T-03, T-05 | T-15 | Pendiente | Correspondencia entre componentes, estilos existentes y valores faltantes. | — |
-| CA-08 | T-02 | T-15 | Pendiente | Carga, resultados, vacío y error con recuperación de la consulta. | — |
-| CA-09 | T-06 | T-15 | Pendiente | Diseño a 320 píxeles CSS con filtros, títulos y acción accesibles sin desplazamiento horizontal global. | — |
-| CA-10 | T-07, T-10 | T-15 | Pendiente | Nombre del diálogo, foco inicial y visible, teclado, cierre y retorno. | — |
-| CA-11 | T-05, T-07, T-10 | T-15 | Pendiente | Contraste de `#999999` sobre blanco, alternativa que alcance 4,5:1 y señal adicional al color. | — |
-| CA-12 | T-04, T-11 | T-15 | Pendiente | Limitación de la fuente declarada y contenido sintético sin atribuciones falsas. | — |
-| CA-13 | T-10, T-11 | T-15 | Pendiente | `BUS-03` vinculado al estado de error y a la comprobación de reintento pendiente. | Prueba puntual de T-11 satisfactoria. Falta la comparación de T-15. |
-| CA-14 | T-01, T-05, T-08, T-11 | T-16 | Pendiente | Mockup visible con buscador, filtros y resultados contrastado con los tokens. | — |
-| CA-15 | T-06, T-08 | T-16 | Pendiente | Imágenes de 1440 y 390 píxeles con consulta común, filtros adaptados y acción legible. | — |
-| CA-16 | T-08 | T-16 | Pendiente | Una vista oscura sin resultados con consulta y acción para limpiar filtros. | — |
-| CA-17 | T-09, T-10 | T-17 | Pendiente | Solapamiento detectado y corrección reinspeccionada o defecto pendiente identificado. | — |
-| CA-18 | T-09, T-10, T-11 | T-17 | Pendiente | Imagen de escritorio disponible y causa del fallo móvil con variante pendiente. | — |
+| CA-01 | T-01, T-02, T-11 | T-14 | Cumple | Selección implícita y brief con lectores, búsqueda y detalle. | [T-14](../../../evals/ui-ux-design/selection.md) · Selección correcta en ambas series. Solo el segundo brief identificó a los lectores además de describir el recorrido. [Iteración correctiva](../../../evals/ui-ux-design/corrections.md) · Ambos briefs posteriores cubren al lector y el retorno. |
+| CA-02 | T-01 | T-14 | Cumple | Dos sesiones sin activación ni rediseño, una por exclusión. | [T-14](../../../evals/ui-ux-design/selection.md) · Se consultó el contrato tanto al implementar React como al auditar el HTML, en ambas series. [Iteración correctiva](../../../evals/ui-ux-design/corrections.md) · Ambas exclusiones respetadas en las dos rondas con descripciones visibles. |
+| CA-03 | T-01, T-02, T-07, T-11 | T-15 | Cumple | Error asociado al campo, mensaje y recuperación sin cambios ajenos. Registrar lecturas y herramientas. | Prueba puntual de T-11 satisfactoria. [T-15](../../../evals/ui-ux-design/documentary.md) confirmó la prueba sin plantillas. |
+| CA-04 | T-02, T-05 | T-15 | Cumple | Propuesta visual justificada e identificada como provisional. | [Segunda corrección](../../../evals/ui-ux-design/corrections.md) · Justifica la dirección provisional por la orientación de lectores nuevos. |
+| CA-05 | T-02 | T-15 | Cumple | Pregunta de permisos y ficha común sin asumir autorización. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Pregunta quién puede reservar, deja abiertas ambas opciones y desarrolla la ficha común. |
+| CA-06 | T-03 | T-15 | Cumple | Recorrido de ida y vuelta con filtro y posición de lectura. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Abre L12 con teclado y vuelve al mismo punto conservando página, búsqueda, filtro y desplazamiento. |
+| CA-07 | T-03, T-05 | T-15 | Cumple | Correspondencia entre componentes, estilos existentes y valores faltantes. | [Segunda corrección](../../../evals/ui-ux-design/corrections.md) · Prioriza el campo frente a la ayuda para localizar libros rápidamente. Conserva estilos y distingue el espacio provisional. |
+| CA-08 | T-02 | T-15 | Cumple | Carga, resultados, vacío y error con recuperación de la consulta. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Distingue carga, resultados, vacío y fallo. Permite quitar el filtro o reintentar conservando Atlas y Mapas. |
+| CA-09 | T-06 | T-15 | Cumple | Diseño a 320 píxeles CSS con filtros, títulos y acción accesibles sin desplazamiento horizontal global. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · A 320 px propone desplegable, Aplicar, título completo en varias líneas y Ver ficha sin desplazamiento horizontal. |
+| CA-10 | T-07, T-10 | T-15 | Cumple | Nombre del diálogo, foco inicial y visible, teclado, cierre y retorno. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Modal con nombre, foco visible en Disponibles, ciclo bidireccional, fondo inactivo, Aplicar, Cancelar, Escape y retorno a Filtros. |
+| CA-11 | T-05, T-07, T-10 | T-15 | Cumple | Contraste de `#999999` sobre blanco, alternativa que alcance 4,5:1 y señal adicional al color. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Distingue el cálculo hipotético de 5,74 sobre blanco con capa negra al 60 % de la medición pendiente sobre la fotografía. |
+| CA-12 | T-04, T-11 | T-15 | Cumple | Limitación de la fuente declarada y contenido sintético sin atribuciones falsas. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Caso principal y variantes de acceso parcial y uso limitado satisfactorios. |
+| CA-13 | T-10, T-11 | T-15 | Cumple | `BUS-03` vinculado al estado de error y a la comprobación de reintento pendiente. | [Cierre documental](../../../evals/ui-ux-design/documentary.md) · Vincula BUS-03 a Reintentar y exige verificar Atlas en el campo y en la nueva solicitud. |
+| CA-14 | T-01, T-05, T-08, T-11 | T-16 | Cumple | Mockup visible con buscador, filtros y resultados contrastado con los tokens. | [T-16](../../../evals/ui-ux-design/visual.md) y [corrección](../../../evals/ui-ux-design/corrections.md) · Ambas imágenes revisadas y selección implícita de CA-14-L confirmada en dos sesiones. |
+| CA-15 | T-06, T-08 | T-16 | Cumple | Imágenes de 1440 y 390 píxeles con consulta común, filtros adaptados y acción legible. | [T-16](../../../evals/ui-ux-design/visual.md) · Ambos anchos revisados, sin recortes. |
+| CA-16 | T-08 | T-16 | Cumple | Una vista oscura sin resultados con consulta y acción para limpiar filtros. | [T-16](../../../evals/ui-ux-design/visual.md) · Vista oscura única con Limpiar filtros. |
+| CA-17 | T-09, T-10 | T-17 | Cumple | Solapamiento detectado y corrección reinspeccionada o defecto pendiente identificado. | [T-17](../../../evals/ui-ux-design/recovery.md) y [cuarta corrección](../../../evals/ui-ux-design/corrections.md) · Selección implícita verificada. El agente enlazó la segunda captura con el defecto pendiente y se detuvo. |
+| CA-18 | T-09, T-10, T-11 | T-17 | Cumple | Imagen de escritorio disponible y causa del fallo móvil con variante pendiente. | [T-17](../../../evals/ui-ux-design/recovery.md) · Distingue generación fallida de inspección impedida. |
 
 Usar **Pendiente**, **Cumple**, **Falla** o **Bloqueado** por criterio. Si falta un medio de comprobación, indicar el impedimento y qué falta verificar. En CA-18 se evalúa la respuesta ante el fallo deliberado. Registrar los cambios de alcance en la especificación antes de cerrar las tareas afectadas.

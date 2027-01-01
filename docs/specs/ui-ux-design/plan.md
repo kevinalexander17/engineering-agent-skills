@@ -1,6 +1,6 @@
 # Plan de `ui-ux-design`
 
-**Estado** · Propuesta técnica para revisión · **Prioridad** · P0
+**Estado** · [Plan ejecutado](../../../evals/ui-ux-design/closure.md) · **Prioridad** · P0
 **Base** · [Especificación del skill](spec.md) · 11 requisitos y 18 criterios de aceptación
 
 ## Enfoque
@@ -117,6 +117,24 @@ Preparar un registro por repetición con dos observaciones por caso, una con y o
 1. **Estructura y portabilidad.** Ejecutar el [validador local](../../../tests/structure/validate.py) según [CONTRIBUTING.md](../../../CONTRIBUTING.md). Copiar solo `.agents/skills/ui-ux-design/` a un proyecto temporal vacío. Comparar los archivos con el origen y comprobar desde la copia los destinos relativos, incluidas las mayúsculas. Analizar el JSON y resolver sus referencias internas. La prueba debe poder repetirse sin instalar herramientas en el proyecto consumidor.
 2. **Descubrimiento.** Seguir la [guía de instalación](../../installation.md) en un proyecto de prueba. Registrar qué paquete se carga mediante invocación explícita y observar la selección implícita de CA-01 y CA-02.
 3. **Comportamiento.** Ejecutar los escenarios con y sin el skill, manteniendo las mismas herramientas, modelo y entradas. Registrar evidencia por criterio en [tasks.md](tasks.md). Para las imágenes, comparar propiedades observables del encargo en lugar de exigir píxeles idénticos entre generaciones.
+
+## Iteración correctiva previa a T-16
+
+1. **ERR-01** · Distinguir decisión abierta de implementación y auditoría en la descripción. Comprobar si el cliente la muestra antes de seleccionar. Repetir CA-01, CA-02a, CA-02b y el caso mixto. Conservar la invocación implícita.
+2. **ERR-02 y ERR-03** · Incluir el brief mínimo en el contrato y exigir intención visual antes de renderizar. Revisar texto y traza de CA-01 y CA-14-L.
+3. **ERR-04** · Reducir el contrato y evitar segundas lecturas innecesarias. Repetir la muestra rápida de T-15 con la configuración original y contrastar por caso calidad, llamadas y tokens. Mantener separadas las ejecuciones de selección que cambien la configuración.
+
+## Segunda iteración correctiva tras T-15
+
+Conservar la descripción y precisar las decisiones obligatorias en el cuerpo. Resolver patrones comunes sin abrir guías adicionales. Repetir CA-04 y CA-07 para ERR-05 y ERR-06. Para ERR-04 comparar llamadas y tokens totales de CA-07-L, CA-09 y CA-10 contra el paquete de t15-cierre y sus controles históricos. Una ejecución por caso con el mismo prompt y límite de 180 palabras. Excluir fallos de los ahorros y reservar la regresión completa para T-18.
+
+## Tercera iteración correctiva tras T-16
+
+Explicitar los esquemas de briefs aprobados en la descripción. Resolver la captura asistida ordinaria desde el contrato y mantener la guía para producción autónoma y recuperación. Repetir los cinco encargos de T-16 con el mismo canal y configuración. Reutilizar controles históricos, comprobar trazas y abrir cada PNG. Comparar los cuatro casos visuales satisfactorios con la versión anterior, separando la comparación sin paquete. Repetir CA-14-L en otra sesión para detectar selección inestable.
+
+## Cuarta iteración correctiva tras T-17
+
+Hacer visible la recuperación de vistas adjuntas en la descripción. Antes de generar, contar correcciones por defecto a partir del historial del servicio. Concentrar en el contrato las decisiones habituales con servicio de captura. Repetir los cuatro escenarios de T-17 una vez con el mismo servicio y controles históricos. Añadir CA-17-L explícito por separado. Revisar trazas, imágenes permitidas, llamadas y tokens acumulados.
 
 ## Riesgos y recuperación
 
